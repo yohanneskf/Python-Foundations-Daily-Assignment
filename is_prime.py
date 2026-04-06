@@ -2,16 +2,16 @@
 
 def is_prime(number):
     if number <= 1:
-        return False  # Numbers less than or equal to 1 are not prime
+        return False 
     
     for i in range(2, number):
         if number % i == 0:
-            return False  # Found a divisor, so not prime
+            return False  
     
-    return True  # No divisors found → prime
+    return True 
 
 
-# Example
+
 num = int(input("Enter a number: "))    
 if is_prime(num):
     print(f"{num} is a prime number")
